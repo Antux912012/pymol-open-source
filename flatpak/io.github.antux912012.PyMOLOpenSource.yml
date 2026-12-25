@@ -95,7 +95,7 @@ modules:
       - type: git
         url: https://github.com/Antux912012/pymol-open-source.git
         branch: master
-        commit: 5c448d743291f79599b9570cd7dbd7d1f9c12bec
+        commit: e576062eeec869a7aa8a55c8ca846bc96aa313eb
       - type: file
         path: pymol-flatpak-launcher
       - type: file
